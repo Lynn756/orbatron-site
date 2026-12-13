@@ -21,7 +21,7 @@ export default function Page() {
           objectFit: "cover",
         }}
       >
-        <source src="/hero.mp4" type="video/mp4" />
+        <source src="/hero.MP4" type="video/mp4" />
       </video>
 
       <div
